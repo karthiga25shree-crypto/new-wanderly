@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery | Wanderly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<button class="menu-toggle">☰</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="planner.html">Trip Planner</a>
+<a href="stories.html">Stories</a>
+<a class="active" href="gallery.html">Gallery</a>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+</header>
+
+<main>
+
+<section class="page-hero">
+<span class="eyebrow">A WORLD IN FRAMES</span>
+<h1>Little windows <em>to elsewhere.</em></h1>
+<p>A collection of places, colours and moments worth remembering.</p>
+</section>
+
+<section class="section gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1000&q=85" alt="Lake and mountains">
+
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85" alt="Italian coast">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Open landscape">
+
+<img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=1000&q=85" alt="Mountain lake">
+
+<img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1000&q=85" alt="Tropical island">
+
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85" alt="Night sky">
+
+</section>
+</main>
+
+<footer class="footer">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+<div><a href="community.html">Community</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+<button class="lightbox-close">×</button>
+<img src="" alt="Expanded gallery image">
+</div>
+
+<div class="modal" id="authModal">
+<div class="modal-card">
+<button class="modal-close">×</button>
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+<h2>Join the journey</h2>
+<form id="authForm">
+<label>Your name<input id="authName" required></label>
+<label>Email<input id="authEmail" type="email" required></label>
+<label>Password<input id="authPassword" type="password" minlength="4" required></label>
+<button class="btn full">Create account / Log in</button>
+</form>
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
