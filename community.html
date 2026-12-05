@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community | Wanderly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<button class="menu-toggle">☰</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="planner.html">Trip Planner</a>
+<a href="stories.html">Stories</a>
+<a href="gallery.html">Gallery</a>
+<a class="active" href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+</header>
+
+<main>
+
+<section class="page-hero">
+<span class="eyebrow">TRAVEL IS BETTER SHARED</span>
+<h1>Stories bring us <em>together.</em></h1>
+<p>Share a travel moment, a tip or a place you think everyone should see.</p>
+</section>
+
+<section class="section community-layout">
+
+<div class="panel">
+
+<span class="eyebrow">YOUR POSTCARD TO THE COMMUNITY</span>
+<h2>Share an update</h2>
+
+<form id="postForm">
+
+<label>Your name
+<input id="postName" placeholder="Your name" required>
+</label>
+
+<label>Where did you go?
+<input id="postPlace" placeholder="Destination" required>
+</label>
+
+<label>Your story
+<textarea id="postText" rows="4"
+placeholder="Share a tip, memory or recommendation..." required></textarea>
+</label>
+
+<button class="btn">Publish post</button>
+
+</form>
+
+<p class="fine-print">
+Demo community: posts are saved in this browser only.
+They are not visible to other visitors.
+</p>
+
+</div>
+
+<div>
+
+<div class="section-heading compact">
+<div>
+<span class="eyebrow">FROM FELLOW EXPLORERS</span>
+<h2>Community notes</h2>
+</div>
+</div>
+
+<div id="communityFeed" class="community-feed"></div>
+
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+<div><a href="community.html">Community</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<div class="modal" id="authModal">
+<div class="modal-card">
+<button class="modal-close">×</button>
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+<h2>Join the journey</h2>
+<form id="authForm">
+<label>Your name<input id="authName" required></label>
+<label>Email<input id="authEmail" type="email" required></label>
+<label>Password<input id="authPassword" type="password" minlength="4" required></label>
+<button class="btn full">Create account / Log in</button>
+</form>
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
