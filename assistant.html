@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Travel Guide | Wanderly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<button class="menu-toggle">☰</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="planner.html">Trip Planner</a>
+<a href="stories.html">Stories</a>
+<a href="gallery.html">Gallery</a>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+</header>
+
+<main>
+
+<section class="page-hero">
+<span class="eyebrow">YOUR POCKET-SIZED TRAVEL COMPANION</span>
+<h1>Ask away. <em>Wander more.</em></h1>
+<p>Tell us what kind of trip you dream about.</p>
+</section>
+
+<section class="section assistant-layout">
+
+<div class="panel chat-panel">
+
+<div class="chat-heading">
+<div class="assistant-avatar">✦</div>
+<div>
+<h2>Wanderly travel guide</h2>
+<p class="muted">Ready to help you explore</p>
+</div>
+<span class="online-dot">● Online</span>
+</div>
+
+<div id="chatMessages" class="chat-messages">
+<div class="chat-bubble bot">
+Hello, explorer! 🌍 Tell me your budget, travel month,
+interests or dream destination. I can suggest ideas for your trip.
+</div>
+</div>
+
+<div class="suggestions">
+<button class="suggestion">Suggest a 3-day beach trip</button>
+<button class="suggestion">I love mountains and nature</button>
+<button class="suggestion">Plan a budget trip under ₹10,000</button>
+</div>
+
+<form id="chatForm" class="chat-form">
+<input id="chatInput" placeholder="Ask your travel question..." required>
+<button class="btn">Send ↑</button>
+</form>
+
+<p class="fine-print">
+This is a demo assistant using built-in suggestions, not a live AI service.
+</p>
+
+</div>
+
+<aside class="panel">
+
+<span class="eyebrow">TRAVEL MATCH</span>
+<h2>Personalized recommendations</h2>
+
+<p class="muted">
+Choose what you enjoy and discover a destination idea.
+</p>
+
+<form id="recommendForm">
+
+<label>What sounds best?
+<select id="interest">
+<option value="beach">Beaches & relaxation</option>
+<option value="nature">Mountains & nature</option>
+<option value="city">Cities, art & food</option>
+<option value="culture">Culture & heritage</option>
+</select>
+</label>
+
+<label>Budget per person
+<select id="recBudget">
+<option value="low">Under ₹10,000</option>
+<option value="mid">₹10,000–₹30,000</option>
+<option value="high">₹30,000+</option>
+</select>
+</label>
+
+<button class="btn full">Find my match</button>
+
+</form>
+
+<div id="recommendResult" class="recommend-result">
+Your travel match will appear here.
+</div>
+
+</aside>
+</section>
+</main>
+
+<footer class="footer">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+<div><a href="community.html">Community</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<div class="modal" id="authModal">
+<div class="modal-card">
+<button class="modal-close">×</button>
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+<h2>Join the journey</h2>
+<form id="authForm">
+<label>Your name<input id="authName" required></label>
+<label>Email<input id="authEmail" type="email" required></label>
+<label>Password<input id="authPassword" type="password" minlength="4" required></label>
+<button class="btn full">Create account / Log in</button>
+</form>
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
