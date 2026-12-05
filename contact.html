@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Wanderly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<button class="menu-toggle">☰</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="planner.html">Trip Planner</a>
+<a href="stories.html">Stories</a>
+<a href="gallery.html">Gallery</a>
+<a href="community.html">Community</a>
+<a class="active" href="contact.html">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+</header>
+
+<main>
+
+<section class="page-hero">
+<span class="eyebrow">SAY HELLO</span>
+<h1>Let's talk <em>travel.</em></h1>
+<p>Questions, ideas or a story to share? We'd love to hear from you.</p>
+</section>
+
+<section class="section contact-layout">
+
+<div>
+<span class="eyebrow">GET IN TOUCH</span>
+<h2>Every great journey<br>starts with a hello.</h2>
+<p class="lead">Use the form to open an email draft with your message.</p>
+<p class="muted">Email: replace-this@example.com</p>
+</div>
+
+<form id="contactForm" class="panel">
+
+<label>Your name
+<input id="contactName" required placeholder="Your name">
+</label>
+
+<label>Email
+<input id="contactEmail" type="email" required placeholder="you@example.com">
+</label>
+
+<label>Message
+<textarea id="contactMessage" rows="5" required placeholder="Tell us what's on your mind..."></textarea>
+</label>
+
+<button class="btn">Prepare email ↗</button>
+
+<p class="fine-print">
+This form opens your email application; it does not store or send messages itself.
+</p>
+
+</form>
+</section>
+</main>
+
+<footer class="footer">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+<div><a href="community.html">Community</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<div class="modal" id="authModal">
+<div class="modal-card">
+<button class="modal-close">×</button>
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+<h2>Join the journey</h2>
+<form id="authForm">
+<label>Your name<input id="authName" required></label>
+<label>Email<input id="authEmail" type="email" required></label>
+<label>Password<input id="authPassword" type="password" minlength="4" required></label>
+<button class="btn full">Create account / Log in</button>
+</form>
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
