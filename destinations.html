@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Destinations | Wanderly</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+
+<button class="menu-toggle">☰</button>
+
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a class="active" href="destinations.html">Destinations</a>
+<a href="planner.html">Trip Planner</a>
+<a href="stories.html">Stories</a>
+<a href="gallery.html">Gallery</a>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+
+</header>
+
+<main>
+
+<section class="page-hero">
+
+<span class="eyebrow">THE WORLD, WAITING</span>
+
+<h1>Find your next <em>escape.</em></h1>
+
+<p>Search, explore and save the places calling your name.</p>
+
+</section>
+
+<section class="section">
+
+<div class="search-row">
+
+<input
+id="destinationSearch"
+type="search"
+placeholder="Search places or countries..."
+>
+
+<span class="wishlist-total">
+♡ <b id="wishlistCount">0</b> saved
+</span>
+
+</div>
+
+<div class="filter-row">
+
+<button class="filter-btn active" data-filter="all">All places</button>
+
+<button class="filter-btn" data-filter="beach">Beaches</button>
+
+<button class="filter-btn" data-filter="nature">Nature</button>
+
+<button class="filter-btn" data-filter="city">Cities</button>
+
+<button class="filter-btn" data-filter="saved">♡ My wishlist</button>
+
+</div>
+
+<div class="destination-grid" id="destinationGrid">
+
+<article class="destination-card"
+data-category="beach"
+data-name="Santorini"
+data-country="Greece">
+
+<img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85" alt="Santorini">
+
+<div class="card-copy">
+<span>GREECE · BEACH</span>
+<h3>Santorini</h3>
+<p>Whitewashed villages and blue horizons.</p>
+<a href="planner.html" class="text-link">Plan a visit →</a>
+</div>
+
+</article>
+
+<article class="destination-card"
+data-category="nature"
+data-name="Swiss Alps"
+data-country="Switzerland">
+
+<img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85" alt="Swiss Alps">
+
+<div class="card-copy">
+<span>SWITZERLAND · NATURE</span>
+<h3>Swiss Alps</h3>
+<p>Mountain trails and postcard views.</p>
+<a href="planner.html" class="text-link">Plan a visit →</a>
+</div>
+
+</article>
+
+<article class="destination-card"
+data-category="beach"
+data-name="Bali"
+data-country="Indonesia">
+
+<img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Bali">
+
+<div class="card-copy">
+<span>INDONESIA · BEACH</span>
+<h3>Bali</h3>
+<p>Island rituals, surf and lush escapes.</p>
+<a href="planner.html" class="text-link">Plan a visit →</a>
+</div>
+
+</article>
+
+<article class="destination-card"
+data-category="city"
+data-name="Paris"
+data-country="France">
+
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85" alt="Paris">
+
+<div class="card-copy">
+<span>FRANCE · CITY</span>
+<h3>Paris</h3>
+<p>Art, cafés and beautiful little streets.</p>
+<a href="planner.html" class="text-link">Plan a visit →</a>
+</div>
+
+</article>
+
+<article class="destination-card"
+data-category="beach"
+data-name="Maldives"
+data-country="Maldives">
+
+<img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85" alt="Maldives">
+
+<div class="card-copy">
+<span>MALDIVES · BEACH</span>
+<h3>Maldives</h3>
+<p>Turquoise water and barefoot days.</p>
+<a href="planner.html" class="text-link">Plan a visit →</a>
+</div>
+
+</article>
+
+<article class="destination-card"
+data-category="nature"
+data-name="Amalfi Coast"
+data-country="Italy">
+
+<img src="https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?auto=format&fit=crop&w=900&q=85" alt="Amalfi Coast">
+
+<div class="card-copy">
+<span>ITALY · NATURE</span>
+<h3>Amalfi Coast</h3>
+<p>Cliffside villages and coastal roads.</p>
+<a href="planner.html" class="text-link">Plan a visit →</a>
+</div>
+
+</article>
+
+</div>
+
+<p class="empty-state" id="emptyDestinations" hidden>
+No places match your search. Try another filter.
+</p>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+
+<div>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</div>
+
+</footer>
+
+<div class="modal" id="authModal">
+
+<div class="modal-card">
+
+<button class="modal-close">×</button>
+
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+
+<h2>Join the journey</h2>
+
+<form id="authForm">
+
+<label>Your name
+<input id="authName" required>
+</label>
+
+<label>Email
+<input id="authEmail" type="email" required>
+</label>
+
+<label>Password
+<input id="authPassword" type="password" minlength="4" required>
+</label>
+
+<button class="btn full">Create account / Log in</button>
+
+</form>
+
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
