@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trip Planner | Wanderly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<button class="menu-toggle">☰</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a class="active" href="planner.html">Trip Planner</a>
+<a href="stories.html">Stories</a>
+<a href="gallery.html">Gallery</a>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+</header>
+
+<main>
+
+<section class="page-hero">
+<span class="eyebrow">YOUR JOURNEY, YOUR WAY</span>
+<h1>Make a plan. <em>Make memories.</em></h1>
+<p>Build your itinerary, manage your budget and get ready to go.</p>
+</section>
+
+<section class="section planner-layout">
+
+<div class="panel">
+<span class="eyebrow">01 · YOUR TRIP</span>
+<h2>Trip details</h2>
+
+<form id="tripForm" class="form-grid">
+
+<label>Destination
+<input id="tripDestination" required placeholder="e.g. Bali">
+</label>
+
+<label>Starting date
+<input id="tripDate" type="date">
+</label>
+
+<label>Number of days
+<input id="tripDays" type="number" min="1" max="60" value="5">
+</label>
+
+<label>Travel style
+<select id="tripStyle">
+<option>Relaxed</option>
+<option>Adventure</option>
+<option>Culture & food</option>
+<option>Luxury</option>
+<option>Budget-friendly</option>
+</select>
+</label>
+
+<button class="btn" type="submit">Save trip details</button>
+</form>
+
+<p class="status" id="tripStatus"></p>
+<div id="itinerary" class="itinerary"></div>
+</div>
+
+<div class="panel">
+<span class="eyebrow">02 · BUDGET</span>
+<h2>Budget calculator</h2>
+<p class="muted">Estimate your trip cost in Indian rupees.</p>
+
+<div class="form-grid">
+
+<label>Transport ₹
+<input class="cost-input" id="transportCost" type="number" min="0" value="5000">
+</label>
+
+<label>Stay ₹
+<input class="cost-input" id="stayCost" type="number" min="0" value="8000">
+</label>
+
+<label>Food ₹
+<input class="cost-input" id="foodCost" type="number" min="0" value="3000">
+</label>
+
+<label>Activities ₹
+<input class="cost-input" id="activityCost" type="number" min="0" value="2000">
+</label>
+
+</div>
+
+<div class="budget-total">
+<span>Estimated total</span>
+<strong id="budgetTotal">₹18,000</strong>
+</div>
+
+<button class="btn btn-outline" id="saveBudget">Save budget</button>
+</div>
+
+<div class="panel">
+<span class="eyebrow">03 · GET READY</span>
+<h2>Packing checklist</h2>
+
+<form id="packingForm" class="inline-form">
+<input id="packingItem" placeholder="Add an item..." required>
+<button class="btn" type="submit">Add</button>
+</form>
+
+<div class="progress-track">
+<span id="packingProgress"></span>
+</div>
+
+<p class="muted" id="packingCount">0 items packed</p>
+<ul id="packingList" class="check-list"></ul>
+</div>
+
+<div class="panel">
+<span class="eyebrow">04 · LOCAL CONDITIONS</span>
+<h2>Weather preview</h2>
+
+<p class="muted">Enter a city to check current weather.</p>
+
+<form id="weatherForm" class="inline-form">
+<input id="weatherCity" placeholder="e.g. Chennai" required>
+<button class="btn" type="submit">Check</button>
+</form>
+
+<div id="weatherResult" class="weather-result">
+Your weather update will appear here.
+</div>
+</div>
+
+<div class="panel map-panel">
+<span class="eyebrow">05 · EXPLORE THE AREA</span>
+<h2>Travel map</h2>
+
+<p class="muted">Search a destination to view its location.</p>
+
+<form id="mapForm" class="inline-form">
+<input id="mapPlace" placeholder="e.g. Eiffel Tower, Paris" required>
+<button class="btn" type="submit">Find place</button>
+</form>
+
+<iframe id="travelMap"
+title="Travel map"
+src="https://www.openstreetmap.org/export/embed.html?bbox=2.25%2C48.80%2C2.45%2C48.90&layer=mapnik"
+loading="lazy"></iframe>
+
+<a id="mapLink" class="text-link" target="_blank" href="https://www.openstreetmap.org/">
+Open larger map ↗
+</a>
+</div>
+
+</section>
+</main>
+
+<footer class="footer">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+<div><a href="community.html">Community</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<div class="modal" id="authModal">
+<div class="modal-card">
+<button class="modal-close">×</button>
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+<h2>Join the journey</h2>
+<form id="authForm">
+<label>Your name<input id="authName" required></label>
+<label>Email<input id="authEmail" type="email" required></label>
+<label>Password<input id="authPassword" type="password" minlength="4" required></label>
+<button class="btn full">Create account / Log in</button>
+</form>
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
