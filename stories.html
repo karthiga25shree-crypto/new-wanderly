@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travel Stories | Wanderly</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<button class="menu-toggle">☰</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="planner.html">Trip Planner</a>
+<a class="active" href="stories.html">Stories</a>
+<a href="gallery.html">Gallery</a>
+<a href="community.html">Community</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-small btn-outline" href="assistant.html">✦ AI Guide</a>
+<button class="icon-btn theme-toggle">☾</button>
+<button class="btn btn-small login-open">Log in</button>
+</div>
+</header>
+
+<main>
+
+<section class="page-hero">
+<span class="eyebrow">NOTES FROM THE ROAD</span>
+<h1>Every journey tells <em>a story.</em></h1>
+<p>Little reminders of how big and beautiful the world can be.</p>
+</section>
+
+<section class="section feature-grid">
+
+<article class="story-card">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85" alt="Italian coast">
+<div class="card-copy">
+<span>ITALY · SLOW TRAVEL</span>
+<h3>A slower kind of summer</h3>
+<p>Taking the scenic route along the coast, one small village at a time.</p>
+</div>
+</article>
+
+<article class="story-card">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="Mountains">
+<div class="card-copy">
+<span>MOUNTAINS · ADVENTURE</span>
+<h3>Where the air feels different</h3>
+<p>A mountain morning has a way of putting everything into perspective.</p>
+</div>
+</article>
+
+<article class="story-card">
+<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Kyoto">
+<div class="card-copy">
+<span>JAPAN · CULTURE</span>
+<h3>Getting lost in Kyoto</h3>
+<p>Quiet lanes, warm tea and unexpected discoveries.</p>
+</div>
+</article>
+
+</section>
+</main>
+
+<footer class="footer">
+<a class="brand" href="index.html">wanderly<span>.</span></a>
+<p>Made for the curious. © <span class="year"></span> Wanderly</p>
+<div><a href="community.html">Community</a><a href="contact.html">Contact</a></div>
+</footer>
+
+<div class="modal" id="authModal">
+<div class="modal-card">
+<button class="modal-close">×</button>
+<span class="eyebrow">WELCOME TO WANDERLY</span>
+<h2>Join the journey</h2>
+<form id="authForm">
+<label>Your name<input id="authName" required></label>
+<label>Email<input id="authEmail" type="email" required></label>
+<label>Password<input id="authPassword" type="password" minlength="4" required></label>
+<button class="btn full">Create account / Log in</button>
+</form>
+<p class="fine-print">Demo only; account details stay in this browser.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
